@@ -1,6 +1,6 @@
 {
-  "name": "Trouve (MoteurPrompts)",
-  "short_name": "Trouve",
+  "name": "PromptFinder",
+  "short_name": "PromptFinder",
   "icons": [
     {
       "src": "icon-192.png",

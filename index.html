@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Trouve — moteur de recherche de prompts</title>
-<meta name="description" content="Décris ce que tu veux faire : Trouve affiche les 6 prompts les plus adaptés, prêts à copier. Ta bibliothèque de prompts reste dans ton navigateur, sans compte.">
+<title>PromptFinder — moteur de recherche de prompts</title>
+<meta name="description" content="Décris ce que tu veux faire : PromptFinder affiche les 6 prompts les plus adaptés, prêts à copier. Ta bibliothèque de prompts reste dans ton navigateur, sans compte.">
 <style>
   :root{
     --bg:#f7f7f5; --card:#fff; --ink:#1d1d1f; --muted:#6b6b70; --line:#e4e4e0;
@@ -152,13 +152,13 @@ function adSlot(slot) {
 
 
 <header class="top">
-  <div class="logo" onclick="resetHome()"><img src="logo.svg" alt="" width="30" height="30">Trou<span>ve</span></div>
+  <div class="logo" onclick="resetHome()"><img src="logo.svg" alt="" width="30" height="30">Prompt<span>Finder</span></div>
   <button class="btn" onclick="openManager()">Gérer les prompts (<span id="count">0</span>)</button>
 </header>
 
 <main>
   <section class="hero">
-    <h1><img src="logo.svg" alt="" width="46" height="46">Trou<span>ve</span> le bon prompt</h1>
+    <h1><img src="logo.svg" alt="" width="46" height="46">Prompt<span>Finder</span> le bon prompt</h1>
     <p>Décris ce que tu veux faire — le moteur affiche les 6 prompts les plus adaptés, prêts à copier.</p>
     <form class="searchbox" onsubmit="event.preventDefault();runSearch()">
       <input id="q" autocomplete="off" placeholder="Ex. : écrire un mail pour relancer un client qui ne paie pas">
